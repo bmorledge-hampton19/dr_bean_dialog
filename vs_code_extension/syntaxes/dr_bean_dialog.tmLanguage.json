@@ -1,0 +1,39 @@
+{
+	"fileTypes": ["dialog"],
+	"scopeName": "text.dr.bean.dialog",
+	"name": "Dr. Bean Dialog",
+	"patterns": [
+		{"include": "#tag"},
+		{"include": "#comment"},
+		{"include": "#escape"},
+		{"include": "#default_text"}
+	],
+	"repository": {
+		"tag": {
+			"name": "tag.dr.bean.dialog",
+			"begin": "\\[",
+			"end": "\\]",
+			"beginCaptures": { "0": { "name": "punctuation.definition.tag.begin.dr.bean.dialog" } },
+			"endCaptures": { "0": { "name": "punctuation.definition.tag.end.dr.bean.dialog" } },
+			"contentName": "variable.dr.bean.dialog",
+			"patterns": [
+				{
+					"name": "entity.name.function.dr.bean.dialog",
+					"match": "\\G\\|?/?.+?\\b"
+				}
+			]
+		},
+		"comment": {
+			"name": "comment.line.dr.bean.dialog",
+			"match": "#.*$\\n?"
+		},
+		"escape": {
+			"name": "constant.character.escape.dr.bean.dialog",
+			"match": "\\\\"
+		},
+		"default_text": {
+			"name": "string.dr.bean.dialog",
+			"match": "\\S[^\\[#\\\\]*"
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+  "name": "dr-bean-dialog",
+  "displayName": "Dr. Bean Dialog",
+  "description": "Syntax highlighting for my dialog format",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "dr-bean-dialog",
+      "aliases": ["Dr. Bean Dialog", "dr-bean-dialog"],
+      "extensions": [".dialog"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "dr-bean-dialog",
+      "scopeName": "text.dr.bean.dialog",
+      "path": "./syntaxes/dr_bean_dialog.tmLanguage.json"
+    }]
+  }
+}
