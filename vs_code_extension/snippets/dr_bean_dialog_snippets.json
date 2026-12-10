@@ -1,0 +1,143 @@
+{
+    "Compendium": {
+        "prefix": ["COMPENDIUM"],
+        "body": ["COMPENDIUM ${1:title}"],
+        "description": "The start of a compendium."
+    },
+
+    "Directory Location": {
+        "prefix": ["DIRECTORY"],
+        "body": ["DIRECTORY ${1:dir_path}"],
+        "description": "A dialog location based on a directory path."
+    },
+    "NPC Location": {
+        "prefix": ["NPC"],
+        "body": ["NPC ${1:region} ${2:room} ${3:npc_name}"],
+        "description": "A dialog location based on an NPC."
+    },
+    "Object Location": {
+        "prefix": ["OBJECT"],
+        "body": ["OBJECT ${1:region} ${2:room} ${3:object_name}"],
+        "description": "A dialog location based on an interactable object."
+    },
+
+    "Dialog Set": {
+        "prefix": ["DIALOG_SET"],
+        "body": ["DIALOG_SET ${1:title}"],
+        "description": "Indicates the start of a dialog set."
+    },
+
+    "Dialog Action": {
+        "prefix": ["DIALOG_ACTION"],
+        "body": ["DIALOG_ACTION"],
+        "description": "Indicates the start of a dialog action."
+    },
+
+    "Snap In Portrait Action": {
+        "prefix": ["SNAP_IN"],
+        "body": ["SNAP_IN ${1:character} ${2:pose} ${3:position}"],
+        "description": "Immediately creates a portrait at the indicated position."
+    },
+    "Snap Out Portrait Action": {
+        "prefix": ["SNAP_OUT"],
+        "body": ["SNAP_OUT ${1:position}"],
+        "description": "Immediately removes the portrait at the indicated position."
+    },
+    "Snap Transition Portrait Action": {
+        "prefix": ["SNAP_TRANS"],
+        "body": ["SNAP_TRANS ${1:character} ${2:pose} ${3:position}"],
+        "description": "Immediately switches out the portrait at the indicated position for another."
+    },
+
+    "Fade In Portrait Action": {
+        "prefix": ["FADE_IN"],
+        "body": ["FADE_IN ${1:character} ${2:pose} ${3:position}"],
+        "description": "Fades in a portrait at the indicated position."
+    },
+    "Fade Out Portrait Action": {
+        "prefix": ["FADE_OUT"],
+        "body": ["FADE_OUT ${1:position}"],
+        "description": "Fades out the portrait at the indicated position."
+    },
+    "Fade Transition Portrait Action": {
+        "prefix": ["FADE_TRANS"],
+        "body": ["FADE_TRANS ${1:character} ${2:pose} ${3:position}"],
+        "description": "Cross fades the portrait at the indicated position into another portrait."
+    },
+
+    "Slide In Portrait Action": {
+        "prefix": ["SLIDE_IN"],
+        "body": ["SLIDE_IN ${1:character} ${2:pose} ${3:position}"],
+        "description": "Slide in a portrait from off-screen to the indicated position."
+    },
+    "Slide In Portrait Action (+direction)": {
+        "prefix": ["SLIDE_IN"],
+        "body": ["SLIDE_IN ${1:character} ${2:pose} ${3:position} ${4:direction}"],
+        "description": "Slide in a portrait from off-screen to the indicated position."
+    },
+    "Slide Out Portrait Action": {
+        "prefix": ["SLIDE_OUT"],
+        "body": ["SLIDE_OUT ${1:position}"],
+        "description": "Slide the portrait at the indicated position off-screen."
+    },
+    "Slide Out Portrait Action (+direction)": {
+        "prefix": ["SLIDE_OUT"],
+        "body": ["SLIDE_OUT ${1:position} ${2:direction}"],
+        "description": "Slide the portrait at the indicated position off-screen."
+    },
+    "Slide Transition Portrait Action": {
+        "prefix": ["SLIDE_TRANS"],
+        "body": ["SLIDE_TRANS ${1:starting_position} ${2:destination}"],
+        "description": "Slide a portrait from one position to another."
+    },
+
+    "Focus Portrait Action": {
+        "prefix": ["FOCUS"],
+        "body": ["FOCUS ${1:position}"],
+        "description": "Focus the portrait at the given position and automatically unfocus all others."
+    },
+    "Focus Additive Portrait Action": {
+        "prefix": ["FOCUS_ADD"],
+        "body": ["FOCUS_ADD ${1:position}"],
+        "description": "Focus the portrait at the given position in addition to any other focused portraits."
+    },
+    "Focus All Portrait Action": {
+        "prefix": ["FOCUS_ALL"],
+        "body": ["FOCUS_ALL"],
+        "description": "Focus all portraits."
+    },
+    "Unfocus Portrait Action": {
+        "prefix": ["UNFOCUS"],
+        "body": ["UNFOCUS ${1:position}"],
+        "description": "Unfocus the portrait at the given position"
+    },
+    "Unfocus All Portrait Action": {
+        "prefix": ["UNFOCUS_ALL"],
+        "body": ["UNFOCUS_ALL"],
+        "description": "Unfocus all portraits."
+    },
+
+    "Wait Portrait Action": {
+        "prefix": ["WAIT"],
+        "body": ["WAIT ${1:time_in_seconds}"],
+        "description": "Creates a waiting period (in seconds) between portrait actions."
+    },
+
+    "Block Portrait Action Flow": {
+        "prefix": ["BLOCK"],
+        "body": ["BLOCK"],
+        "description": "Prevents the next portrait action(s) from starting until all previous actions are complete."
+    },
+
+    "Wait For Portrait Actions": {
+        "prefix": ["WAIT_FOR_PORTRAITS"],
+        "body": ["WAIT_FOR_PORTRAITS"],
+        "description": "Delays text scrolling until all portrait actions are complete."
+    },
+
+    "Text Block": {
+        "prefix": ["TEXT"],
+        "body": ["TEXT]", "\t$0", "[/TEXT"],
+        "description": "Creates a double-tagged region that is parsed purely as text (no portrait actions)."
+    }
+}

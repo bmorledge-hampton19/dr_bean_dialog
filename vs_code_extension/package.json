@@ -20,6 +20,17 @@
       "language": "dr-bean-dialog",
       "scopeName": "text.dr.bean.dialog",
       "path": "./syntaxes/dr_bean_dialog.tmLanguage.json"
-    }]
+    }],
+    "snippets": [
+      {
+        "language": "dr-bean-dialog",
+        "path": "./snippets/dr_bean_dialog_snippets.json"
+      }
+    ],
+    "configurationDefaults": {
+      "[dr-bean-dialog]": {
+        "editor.snippetSuggestions": "top"
+      }
+    }
   }
 }
