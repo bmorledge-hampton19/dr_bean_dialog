@@ -5,11 +5,6 @@
         "description": "The start of a compendium."
     },
 
-    "Directory Location": {
-        "prefix": ["DIRECTORY"],
-        "body": ["DIRECTORY ${1:dir_path}"],
-        "description": "A dialog location based on a directory path."
-    },
     "NPC Location": {
         "prefix": ["NPC"],
         "body": ["NPC ${1:region} ${2:room} ${3:npc_name}"],
@@ -19,6 +14,11 @@
         "prefix": ["OBJECT"],
         "body": ["OBJECT ${1:region} ${2:room} ${3:object_name}"],
         "description": "A dialog location based on an interactable object."
+    },
+    "Directory Location": {
+        "prefix": ["DIRECTORY"],
+        "body": ["DIRECTORY ${1:dir_path}"],
+        "description": "A dialog location based on a directory path."
     },
 
     "Dialog Set": {
@@ -31,6 +31,63 @@
         "prefix": ["DIALOG_ACTION"],
         "body": ["DIALOG_ACTION"],
         "description": "Indicates the start of a dialog action."
+    },
+
+    "Dialog Action (+name)": {
+        "prefix": ["DIALOG_ACTION"],
+        "body": ["DIALOG_ACTION ${1:action_name}"],
+        "description": "Indicates the start of a dialog action."
+    },
+
+    "Hide Text": {
+        "prefix": ["HIDE_TEXT"],
+        "body": ["HIDE_TEXT"],
+        "description": "Hides the text box for the duration of the parent dialog action."
+    },
+
+    "Await Manual Completion Signal": {
+        "prefix": ["AWAIT_SIGNAL"],
+        "body": ["AWAIT_SIGNAL"],
+        "description": "Prevents the action from completing until the dialog manager receives an external signal."
+    },
+    "Await Manual Completion signal (+timeout)": {
+        "prefix": ["AWAIT_SIGNAL"],
+        "body": ["AWAIT_SIGNAL ${1:timeout}"],
+        "description": "Prevents the action from completing until the dialog manager receives an external signal."
+    },
+
+    "Lock Player Movement": {
+        "prefix": ["LOCK_MOVE"],
+        "body": ["LOCK_MOVE"],
+        "description": "Locks player movement in the overworld."
+    },
+    "Unlock Player Movement": {
+        "prefix": ["UNLOCK_MOVE"],
+        "body": ["UNLOCK_MOVE"],
+        "description": "Unlocks player movement in the overworld."
+    },
+
+    "Unskippable": {
+        "prefix": ["NO_SKIP"],
+        "body": ["NO_SKIP"],
+        "description": "Prevents the player from skipping portrait actions and text scrolling."
+    },
+
+    "Auto Advance": {
+        "prefix": ["AUTO_ADVANCE"],
+        "body": ["AUTO_ADVANCE"],
+        "description": "Automatically advances the dialog action after its text finishes scrolling."
+    },
+    "Auto Advance (+delay)": {
+        "prefix": ["AUTO_ADVANCE"],
+        "body": ["AUTO_ADVANCE ${1:delay}"],
+        "description": "Automatically advances the dialog action after its text finishes scrolling."
+    },
+
+    "Closing Action": {
+        "prefix": ["CLOSING"],
+        "body": ["CLOSING"],
+        "description": "Indicates that the action should play as the dialog set exits the scene."
     },
 
     "Snap In Portrait Action": {
@@ -117,9 +174,25 @@
         "description": "Unfocus all portraits."
     },
 
+    "All Snap Out Portrait Action": {
+        "prefix": ["ALL_SNAP_OUT"],
+        "body": ["ALL_SNAP_OUT"],
+        "description": "Snap out all portraits."
+    },
+    "All Fade Out Portrait Action": {
+        "prefix": ["ALL_FADE_OUT"],
+        "body": ["ALL_FADE_OUT"],
+        "description": "Fade out all portraits."
+    },
+    "All Slide Out Portrait Action": {
+        "prefix": ["ALL_SLIDE_OUT"],
+        "body": ["ALL_SLIDE_OUT"],
+        "description": "Slide out all portraits."
+    },
+
     "Wait Portrait Action": {
         "prefix": ["WAIT"],
-        "body": ["WAIT ${1:time_in_seconds}"],
+        "body": ["WAIT ${1:time}"],
         "description": "Creates a waiting period (in seconds) between portrait actions."
     },
 
