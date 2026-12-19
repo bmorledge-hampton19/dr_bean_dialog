@@ -39,6 +39,17 @@
         "description": "Indicates the start of a dialog action."
     },
 
+    "Mandatory Flags": {
+        "prefix": ["SHOW_IF"],
+        "body": ["SHOW_IF ${1:flags}"],
+        "description": "Lists flags that must be PRESENT in order for the dialog action to play."
+    },
+    "Prohibited Flags": {
+        "prefix": ["SKIP_IF"],
+        "body": ["SKIP_IF ${1:flags}"],
+        "description": "Lists flags that must be ABSENT in order for the dialog action to play."
+    },
+
     "Hide Text": {
         "prefix": ["HIDE_TEXT"],
         "body": ["HIDE_TEXT"],
@@ -206,6 +217,12 @@
         "prefix": ["WAIT_FOR_PORTRAITS"],
         "body": ["WAIT_FOR_PORTRAITS"],
         "description": "Delays text scrolling until all portrait actions are complete."
+    },
+
+    "Choice": {
+        "prefix": ["CHOICE"],
+        "body": ["CHOICE"],
+        "description": "Adds a choice to the dialog action and switches plain text parsing to target it."
     },
 
     "Text Block": {
