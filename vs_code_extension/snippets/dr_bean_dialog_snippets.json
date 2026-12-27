@@ -221,7 +221,7 @@
 
     "Choice": {
         "prefix": ["CHOICE"],
-        "body": ["CHOICE"],
+        "body": ["CHOICE ${1:name}"],
         "description": "Adds a choice to the dialog action and switches plain text parsing to target it."
     },
 
